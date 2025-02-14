@@ -1,5 +1,7 @@
 [Unit]
 Description=Simple Debug Bridge Server
+RequiresMountsFor=/dev/usb-ffs/adb
+Before=gadget-start.service
 
 [Service]
 Type=simple
@@ -11,4 +13,6 @@ Restart=always
 RestartSec=10
 
 [Install]
-WantedBy=multi-user.target
+Also=dev-usb\\x2dffs-adb.mount
+RequiredBy=gadget-start.service
+WantedBy=usb-gadget.target
