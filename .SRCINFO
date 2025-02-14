@@ -23,7 +23,7 @@ pkgbase = sdbd-git
 	conflicts = sdbd
 	replaces = adbd
 	replaces = sdbd
-	source = sdbd::git+https://github.com/openbfdev/sdbd.git#branch=devel
+	source = sdbd::git+https://gitea.classfun.cn:4443/mirrors/sdbd.git#branch=devel
 	source = adbd
 	source = sdbd.service
 	source = dev-usb-ffs-adb.mount

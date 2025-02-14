@@ -16,7 +16,7 @@ optdepends=(
 	"systemd-gadget: for USB gadget setup"
 )
 source=(
-	"${_gitname}::git+${url}#branch=${_branch}"
+	"${_gitname}::git+https://gitea.classfun.cn:4443/mirrors/sdbd.git#branch=${_branch}"
 	adbd
 	sdbd.service
 	dev-usb-ffs-adb.mount
